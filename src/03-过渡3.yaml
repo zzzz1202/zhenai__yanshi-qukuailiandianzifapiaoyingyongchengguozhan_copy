@@ -1,0 +1,13 @@
+$schema: Slideshow
+
+Slideshow:
+  title: 开启展览
+
+  contents:
+    -  Explain:
+        image: https://static.cleword.cn/uploads/8b07d579/U_diIN9YQ4z6FYO4JELD_.jpg
+        text: |
+          ### 欢迎来到南山科技馆👏
+          ###### < 点击屏幕进入展馆 >
+
+    - (call): 04-九大关键事件

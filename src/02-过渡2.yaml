@@ -1,0 +1,10 @@
+$schema: Slideshow
+
+幻灯片:
+  标题: 开篇
+
+  内容:
+
+    - 图片: https://static.cleword.cn/uploads/8b07d579/Fplu0pXstaP02jzeCvcxR.webp.jpg
+        
+    - (call): 03-过渡3

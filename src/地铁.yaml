@@ -1,0 +1,120 @@
+$schema: Dialog
+
+Dialog:
+  title: "对话咯"
+
+  人物列表:
+    - 姓名: 南小税
+      地址: https://static.cleword.cn/images/vpDcSvT-ljwLbnEem54lH.png
+      
+    - 姓名: Tom
+      方向: right
+      地址: https://static.cleword.cn/images/UcErLbpzf84S7Fe4QQteu.png
+      
+    - 姓名: Yoyo
+      方向: right
+      地址: https://static.cleword.cn/images/d4VzXGDRIuz1aNqWXHMPW.png
+
+
+  contents: 
+  - Utterance:
+
+      name: 南小税
+      messages:
+      - 欢迎来到「**地铁篇**」，点击下面的视频查看吧👇🏻
+  - 视频:
+      地址: https://static.cleword.cn/uploads/8b07d579/3eO8zfmoe9VdKSg-bO82o.mp4    
+      封面: https://static.cleword.cn/uploads/8b07d579/67b1JPqcJN-rtvmeXapid.webp.jpg
+  - Utterance:
+      name: Tom
+      messages:
+      - 坐完地铁马上就可以开发票，再也不用每次都跑去跟乘务员要发票了！
+      - 太棒了👍👍👍 
+
+
+
+  - Utterance:
+      name: 南小税
+      messages:
+      - 你还想了解其他应用场景吗？
+      
+
+      
+  - RedioInput:
+      options:
+        - 我想继续了解       
+        - 不需要啦
+        
+  - (match):
+    - pattern: 我想继续了解
+      contents:
+      - Utterance:
+          name: 南小税
+          messages:
+          - 那我们继续😏
+          
+      - (jump): 07-应用成果目录
+          
+    - pattern: 不需要啦
+      contents:
+      - Utterance:
+          name: 南小税
+          messages:
+          - 那我们的应用场景分享到此就结束啦
+  - Utterance:
+      name: 南小税
+      messages:
+      - 从以上的场景中，大家已经感受到了科技给我们生活带来的便捷😁      
+      - 随着技术的不断升级更新，相信区块链电子发票能够给我们带来更多的惊喜！
+  - 撒花:      
+
+  - Utterance:
+      name: 南小税
+      messages:
+      -  本次展览收获怎么样呢？让我来考考你~
+      
+  - 问卷:
+      类型: 多选
+      标题: 【课堂练习】除了以上的五大场景，你知道还有哪些场景应用了区块链电子发票吗？
+      选项:
+        - A.不动产销售
+        - B.商超
+        - C.机场 
+      答案:
+        - A.不动产销售
+        - B.商超
+      解析: |
+        不动产销售 & 商超      
+
+  - Utterance:
+      name: 南小税
+      messages:
+      -  答案是不动产销售和商超，你答对了吗？
+
+  - RedioInput:
+      options:
+        - 我答对啦      
+        - 我没有答对
+        
+  - (match):
+    - pattern: 我答对啦 
+      contents:
+      - Utterance:
+          name: 南小税
+          messages:
+          - 你真棒👏👏👏
+          
+          
+    - pattern: 我没有答对
+      contents:
+      - Utterance:
+          name: 南小税
+          messages:
+          - 可以去**发展历程**展区继续了解😏
+
+
+
+  - (call): 08-结束       
+          
+       
+          

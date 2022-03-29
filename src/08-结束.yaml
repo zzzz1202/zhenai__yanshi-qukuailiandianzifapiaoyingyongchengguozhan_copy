@@ -1,0 +1,81 @@
+$schema: Dialog
+
+Dialog:
+  title: "对话咯"
+
+  人物列表:
+    - 姓名: 南小税
+      地址: https://static.cleword.cn/images/vpDcSvT-ljwLbnEem54lH.png
+      
+    - 姓名: Tom
+      方向: right
+      地址: https://static.cleword.cn/images/UcErLbpzf84S7Fe4QQteu.png
+      
+    - 姓名: Yoyo
+      方向: right
+      地址: https://static.cleword.cn/images/d4VzXGDRIuz1aNqWXHMPW.png
+           
+
+  contents:
+
+
+  - Utterance:
+      name: 南小税
+      messages:
+      -  到此，我们已经完成了「**区块链电子发票应用成果展**」参观👏
+
+
+  - Utterance:
+      name: 南小税
+      messages:
+      -  针对本次展览，让我们一起来回顾下本次的行程的一些关键点吧。  
+      
+  - 图片:
+      地址: https://static.cleword.cn/images/OzKKFeYXXkLcVWf-FT3JB.jpg
+   
+         
+  - Utterance:
+      name: 南小税
+      messages:
+      -  很开心能与大家度过一段美好的时间，我们为各位准备了本次展馆纪念徽章🎖   
+      -  将会由Tom统一给大家发放。
+      
+      
+      
+  - Utterance:
+      name: Tom
+      messages:
+      -  为了让大家能够更好的保留下这段旅程的回忆，我们精心定制了三周年的纪念徽章👇🏻
+
+  - 图片:
+      地址: https://static.cleword.cn/images/y7u0ZgbSbZ7_7f_TW-7Hl.jpg         
+ 
+ 
+  - RedioInput:
+      options:
+        - 这个展真的让人收获满满🙋‍♂🙋‍♂🙋‍♂ 
+
+  - Utterance:
+      name: Tom
+      messages:
+      -  为了能够持续提供更好的服务和体验，希望您对本次的展览做出反馈。
+
+  - 内嵌:
+      链接: https://www.wjx.cn/vj/wsm1M4w.aspx
+
+          
+        
+  - Utterance:
+      name: Tom
+      messages:
+      -  至此，今天参展流程就全部结束了，非常感谢各位的到来。
+      -  让我们继续关注区块链电子发票的发展，期盼着下一个周年纪念展的到来👏👏👏
+      -  再会😁
+
+  - 图片:
+      地址: https://static.cleword.cn/uploads/8b07d579/acYBfVqH65Yj97f_XOjVv.jpg         
+ 
+      
+  - 完课: 
+  - 结束: 
+      

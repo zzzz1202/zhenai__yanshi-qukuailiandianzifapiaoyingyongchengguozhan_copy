@@ -1,0 +1,18 @@
+$schema: Slideshow
+
+Slideshow:
+  title: 背景过渡
+
+  contents:
+    -  Explain:
+        image: https://static.cleword.cn/images/DzfflPd_wVU_w4lxklHSY.png
+        text: |
+          ##  欢迎来到
+          ###「区块链电子发票成果展」
+          ### 你有一份「观展指南」待领取
+          ###### <点击观展指南阅读>
+
+
+    
+    - (call): 02-过渡2
+

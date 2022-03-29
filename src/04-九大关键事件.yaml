@@ -1,0 +1,187 @@
+$schema: Dialog
+
+Dialog:
+  title: "对话咯"
+
+
+  大纲列表:
+    - 标题: 1. 发展历程
+      等级: 1
+    - 标题: 2. 应用成果
+      等级: 1
+
+  
+
+  人物列表:
+    - 姓名: 南小税
+      地址: https://static.cleword.cn/images/vpDcSvT-ljwLbnEem54lH.png
+      
+    - 姓名: Tom
+      方向: right
+      地址: https://static.cleword.cn/images/UcErLbpzf84S7Fe4QQteu.png
+      
+    - 姓名: Yoyo
+      方向: right
+      地址: https://static.cleword.cn/images/FGlAYecdSMz5kOWRF24IY.png
+           
+# 1. 项目简介
+
+  contents:
+
+
+  - Utterance:
+      name: 南小税
+      messages:
+      - 大家好，我是AI导游-南小税 <点击下面的Enter键继续>
+      - 很开心与大家见面！
+
+  - 撒花:
+
+  - Utterance:
+      name: 南小税
+      messages:
+      - 本次展馆参观预计需要3分钟，请各位做好时间安排。
+      - 首先给大家介绍2个人认识 <点击头像看详情>
+
+     
+  - Figures:
+    - avatar: https://static.cleword.cn/images/Rb1VySRdSK3-BTwZc_i0r.png
+      name: Tom
+      title: 实习助理
+      summary: 学习助手&气氛担当！
+      details: 学习助手           
+
+
+    - avatar: https://static.cleword.cn/images/aqYcj0nUWFxpPgvIFVptX.png
+      name: Yoyo
+      title: 科研人员
+      summary: 专注科学研究👩🎓
+      details: 税务专家          
+
+
+  - Utterance:
+      name: 南小税
+      messages:
+      - 将由我们陪你一起完成本次参展，首先进入的是「**发展历程**」展区。
+      
+  - Utterance:
+      name: 南小税
+      messages:
+      - Are you ready?
+      
+  - 单选:
+      选项:
+        - 准备好了，赶紧去看看吧🏃🏻‍♀️🏃🏻‍♀
+
+# 2. 发展历程
+  - 大纲:
+      标题: 1. 发展历程
+      等级: 1  
+
+  - 图片:
+      地址: https://static.cleword.cn/uploads/8b07d579/3PsFlIJiALJfQbF7j747N.jpg        
+
+  - 图片:
+      地址: https://static.cleword.cn/uploads/8b07d579/P_q-fo-K71KuL1f9Fx6DR.jpg
+
+  - 图片:
+      地址: https://static.cleword.cn/uploads/8b07d579/FS0-q9-0XVlyXLKf6eWXJ.jpg
+      
+  - 图片:
+      地址: https://static.cleword.cn/uploads/8b07d579/OoYG8nqqPEyJWdIgevL9Z.jpg      
+      
+  - 图片:
+      地址: https://static.cleword.cn/uploads/8b07d579/H8Buzdh-IcKNWqroMuCXS.jpg        
+
+  - 图片:
+      地址: https://static.cleword.cn/uploads/8b07d579/O31o98czeiHRfmp5MXFOU.jpg     
+      
+  - 图片:
+      地址: https://static.cleword.cn/uploads/8b07d579/APPGAmAIGKWp-NhViRWNB.jpg  
+
+  - 图片:
+      地址:  https://static.cleword.cn/uploads/8b07d579/4_AsWiWyKRzIffSK36IAD.jpg 
+
+
+  - 图片:
+      地址:  https://static.cleword.cn/uploads/8b07d579/cUqT6Y_nA82mnDHVvFFsC.jpg 
+
+  - Utterance:
+      name: 南小税
+      messages:
+      -  以上九大关键事件，你Get了吗？
+  
+  - RedioInput:
+      options:
+        - A.理解并记住       
+        - B.理解但还未全部记住
+        - C.不理解但已记住
+        - D.不理解也没有记住       
+        
+        
+  - (match):
+
+    - pattern: A.理解并记住  
+      contents:
+      - Utterance:
+          name: 南小税
+          messages:
+          -  哎哟，不错哟！说明跟得上南小税的脚步！继续加油！↖(^ω^)↗
+
+    - pattern: B.理解但还未全部记住  
+      contents:
+      - Utterance:
+          name: 南小税
+          messages:
+          - |
+             水滴石穿，非一日之功矣！
+
+    - pattern: C.不理解但已记住 
+      contents:
+      - Utterance:
+          name: 南小税
+          messages:
+          -  你的记忆力还是蛮强的！但是为了记忆更牢固，理解记忆还是会让我们记忆东西更长久呢。
+
+    - pattern: D.不理解也没有记住  
+      contents:
+      - Utterance:
+          name: 南小税
+          messages:
+          -  这位同学是不是走神没跟上，没关系，以上内容可以反复查看学习。
+
+# 3. 技术说明          
+
+  - 大纲:
+      标题: 2. 应用成果
+      等级: 1  
+
+         
+  - Utterance:
+      name: 南小税
+      messages:
+      -  在「发展历程」展区，我们了解了区块链电子发票发展轨迹。         
+      -  接下来我们进入第二个展区「应用成果」，一起去感受区块链电子发票给我们生活带来的便利！
+      -  你准备好了吗？
+
+  - RedioInput:
+      options:
+        - 准备好了，赶紧开始吧🎈   
+          
+  - (call): 07-应用成果目录         
+
+
+
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
